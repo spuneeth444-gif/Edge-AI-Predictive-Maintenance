@@ -1,0 +1,8 @@
+pandas
+matplotlib
+scikit-learn
+joblib
+m2cgen
+streamlit
+plotly
+paho-mqtt

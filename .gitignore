@@ -1,0 +1,21 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Compiled executables
+*.exe
+*.o
+
+# Runtime logs
+firmware/machine_events.csv
+firmware/alert_history.csv
+simulation/esp32_sensor_data.csv
+simulation/prediction_history.csv
+
+# IDE and system files
+.vscode/
+.DS_Store
+Thumbs.db
